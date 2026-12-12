@@ -25,9 +25,11 @@ local function openT3()
     end
     if not path or path == "" then return failed() end
 
-    local task = hs.task.new("/usr/bin/open", function(status)
+    -- A Hammerspoon started by T3's terminal can inherit this Electron flag.
+    -- Leaving it set starts T3 as a Node process that exits without a window.
+    local task = hs.task.new("/usr/bin/env", function(status)
         if status ~= 0 then failed() end
-    end, {path})
+    end, {"-u", "ELECTRON_RUN_AS_NODE", "/usr/bin/open", path})
     if not task or not task:start() then failed() end
 end
 
