@@ -29,7 +29,8 @@ Hammerspoon if macOS still reports that access is missing.
 - **Control + Option + Y, O, N or .** selects the top left, top right,
   bottom left or bottom right quarter.
 - **Control + Option + C** centers without resizing. **G** centers at
-  two-thirds width. **Return** maximizes within the margins.
+  two-thirds width with a little extra space above and below. **Return**
+  maximizes within the margins.
 - **Control + Option + = or -** grows or shrinks the window. Hold to repeat.
 
 Adjust the outer margin and resize increment at the top of
