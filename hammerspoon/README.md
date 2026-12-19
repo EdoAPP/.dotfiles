@@ -32,6 +32,8 @@ Hammerspoon if macOS still reports that access is missing.
   two-thirds width with a little extra space above and below. **Return**
   maximizes within the margins.
 - **Control + Option + = or -** grows or shrinks the window. Hold to repeat.
+- **Control + Option + D** shows the desktop. Press it again to bring the
+  windows back.
 
 Adjust the outer margin and resize increment at the top of
 [windows.lua](windows.lua). Adjacent tiles have no gap. Each app can enforce

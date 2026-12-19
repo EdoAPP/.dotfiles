@@ -94,3 +94,6 @@ local function resize(direction)
 end
 bind("=", resize(1), true)
 bind("-", resize(-1), true)
+
+-- Bind directly: showing the desktop shouldn't require a focused window.
+hs.hotkey.bind(mods, "d", hs.spaces.toggleShowDesktop)
